@@ -1,0 +1,12 @@
+{
+  "manifest_version": 1,
+  "type": "payment-gateway",
+  "id": "zoltopay",
+  "name": "Zoltopay",
+  "version": "1.0.1",
+  "description": "Let your clients pay FOSSBilling invoices in Bitcoin, USDT and other cryptocurrencies. Invoices stay in your currency and are marked paid automatically.",
+  "author": {"name": "Zoltopay", "url": "https://zoltopay.com"},
+  "license": "MIT",
+  "homepage_url": "https://zoltopay.com",
+  "requires": {"fossbilling": ">=0.8.0", "php": ">=8.0"}
+}
